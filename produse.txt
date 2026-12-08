@@ -1,0 +1,4 @@
+Modul Gestionare Produse:
+- Categorii: Geci, Pantaloni, Tricouri, Camasi, Rochii, Incaltaminte
+- Proprietati: Brand, Marime, Culoare, Grad de uzura (A, B, C)
+- Pret unitar si sistem de etichetare coduri de bare
