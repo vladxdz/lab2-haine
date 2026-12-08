@@ -4,4 +4,8 @@ Modul Export Rapoarte:
 - Raport pierderi si articole degradate
 
 Modul Export Audit v2
+ feature-rapoarte-v2
+- Raport avansat: Export statistici lunare vânzări pe categorii
+
+ main
  main
