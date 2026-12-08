@@ -1,0 +1,5 @@
+*.log
+*.tmp
+temp/
+config.local.json
+build_out/
