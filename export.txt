@@ -1,1 +1,2 @@
 Modul Export Audit v2
+- Raport avansat: Export statistici lunare vânzări pe categorii
