@@ -4,4 +4,3 @@ Sistem informatic destinat gestionării fluxurilor operaționale dintr-un magazi
 Actualizare realizata direct pe GitHub
 Actualizare finala locala
 Modificare README pentru test staging
-Commit temporar de test revert
