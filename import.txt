@@ -1,0 +1,3 @@
+Modul Import Receptie:
+- Import baloti marfa second-hand din fisiere furnizor (Excel/CSV)
+- Alocare automata serii de loturi la desigilare
