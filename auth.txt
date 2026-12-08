@@ -3,3 +3,4 @@ Modul Autentificare Magazin Second-Hand:
 - Roluri: Administrator, Casier, Sortator marfa
 - Sesiuni securizate cu token JWT
 - Autentificare cu doi factori (2FA) pentru conturile de Administrator
+- Audit log activat

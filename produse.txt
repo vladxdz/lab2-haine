@@ -3,3 +3,4 @@ Modul Gestionare Produse:
 - Proprietati: Brand, Marime, Culoare, Grad de uzura (A, B, C)
 - Pret unitar si sistem de etichetare coduri de bare
 - Calcul automat reduceri de pret in functie de zilele petrecute pe umeras
+- Raport stoc uzat
