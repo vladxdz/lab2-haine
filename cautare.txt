@@ -3,3 +3,4 @@ Modul Cautare si Filtrare:
 - Filtrare avansata: marime (XS-XXL), stare uzura, interval pret
 - Sortare: cele mai noi articole, pret crescator/descrescator
 - Filtrare rapida dupa eticheta de reducere colorata (galben, verde, rosu)
+- Filtrare dupa data achizitiei
