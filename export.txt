@@ -1,0 +1,3 @@
+Modul Export Rapoarte:
+- Export vanzari zilnice si saptamanale in format CSV si PDF
+- Raport pierderi si articole degradate
