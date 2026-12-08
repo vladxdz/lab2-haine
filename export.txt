@@ -1,2 +1,11 @@
+ feature-export
+Modul Export Rapoarte:
+- Export vanzari zilnice si saptamanale in format CSV si PDF
+- Raport pierderi si articole degradate
+
 Modul Export Audit v2
+ feature-rapoarte-v2
 - Raport avansat: Export statistici lunare vânzări pe categorii
+
+ main
+ main
