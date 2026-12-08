@@ -4,3 +4,4 @@ Modul Gestionare Produse:
 - Pret unitar si sistem de etichetare coduri de bare
 - Calcul automat reduceri de pret in functie de zilele petrecute pe umeras
 - Raport stoc uzat
+- Interfață web: Adăugare filtru rapid după mărime și preț în catalog
