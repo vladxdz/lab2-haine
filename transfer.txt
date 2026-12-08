@@ -1,0 +1,4 @@
+Modul Transfer Stocuri:
+- Transfer loturi de haine intre Depozitul Central si Punctul de Vanzare
+- Emitere aviz de insotire marfa si confirmare receptie
+- Notificare automata discrepante stoc la primire
