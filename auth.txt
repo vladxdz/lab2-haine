@@ -1,0 +1,4 @@
+Modul Autentificare Magazin Second-Hand:
+- Autentificare cu email si parola
+- Roluri: Administrator, Casier, Sortator marfa
+- Sesiuni securizate cu token JWT
